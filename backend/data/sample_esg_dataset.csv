@@ -1,0 +1,6 @@
+company_id,name,industry,emissions,energy_mix_renewable_pct,board_diversity_pct,labor_incidents,compliance_issues,supply_chain_incidents,sentiment_score,overall_score,environmental_score,social_score,governance_score
+aurora-energy,Aurora Energy,Utilities,1800,55,38,3,2,4,0.25,62,66,58,62
+novus-tech,Novus Tech,Technology,950,48,44,1,0,1,0.42,78,82,76,75
+terra-foods,Terra Foods,Consumer Staples,2300,35,50,2,1,2,-0.1,69,63,73,71
+helios-motors,Helios Motors,Industrials,3100,22,32,5,3,4,-0.35,48,38,52,54
+pacifica-bank,Pacifica Bank,Financials,1250,60,47,1,2,1,0.18,74,76,71,75
